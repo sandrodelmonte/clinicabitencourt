@@ -1,0 +1,80 @@
+.clinica-bg {
+  background-color: #111111;
+  box-shadow: inset 0 80px #ffffff, inset 0 -80px #ffffff;
+  margin-bottom: 40px;
+}
+
+.clinica {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 80px;
+}
+
+.clinica-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left;
+}
+
+.clinica-conteudo {
+  padding-top: 160px;
+  padding-bottom: 160px;
+}
+
+.clinica-conteudo > span {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.clinica-conteudo h2 {
+  display: block;
+  margin-bottom: 32px;
+}
+
+.clinica-conteudo > p {
+  margin-bottom: 20px;
+}
+
+.clinica a {
+  margin-bottom: 80px;
+}
+
+.clinica-vantagens {
+  display: flex;
+  gap: 40px;
+}
+
+.clinica-vantagens h3 {
+  margin-bottom: 8px;
+  width: max-content;
+}
+
+.clinica-vantagens img {
+  width: 24px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 800px) {
+  .clinica-bg {
+    box-shadow: initial;
+  }
+  .clinica {
+    grid-template-columns: 1fr;
+  }
+  .clinica-conteudo {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .clinica-imagem {
+    max-height: 240px;
+    object-position: top center;
+  }
+}
+
+@media (max-width: 600px) {
+  .clinica-vantagens {
+    flex-direction: column;
+  }
+}

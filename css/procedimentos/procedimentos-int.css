@@ -1,0 +1,38 @@
+.procedimentos-int-bg {
+  background-image: url('../../img/fotos/dentista-cascavel-clinica-bitencourt-5.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.proc-int {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
+
+.proc-int h2 {
+  margin-bottom: 60px;
+}
+
+.proc-int ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, max-content));
+  gap: 40px 80px;
+}
+
+.proc-int h3 {
+  margin-bottom: 8px;
+}
+
+@media(max-width: 800px) {
+  .proc-int {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .proc-int h2 {
+    margin-bottom: 40px;
+  }
+  .proc-int ul {
+    gap: 20px;
+  }
+}

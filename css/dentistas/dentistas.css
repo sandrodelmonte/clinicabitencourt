@@ -1,0 +1,112 @@
+.dentistas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.dentistas-imagem {
+  display: grid;
+}
+
+.dentistas-imagem img{
+  grid-area: 1/1;
+}
+
+.dentistas-imagem span {
+  grid-area: 1/1;
+  place-self: start end;
+  padding: 8px 16px 8px 8px;
+  display: inline-block;
+}
+
+.dentistas-conteudo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+}
+
+.dentistas h2,
+.dentistas p {
+  grid-column: 1/-1;
+}
+
+.dentistas h2 {
+  margin-bottom: 20px;
+}
+
+.dentistas h2::before {
+  content: "";
+  display: block;
+  width: 20px;
+  height: 4px;
+  background-color: #31444B;
+  margin-bottom: 8px;
+}
+
+.dentistas p {
+  margin-bottom: 32px;
+}
+
+.dentistas a {
+  place-self: end;
+}
+
+.dentistas li {
+  display:flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dentistas ul {
+  display: grid;
+  gap: 16px;
+}
+
+.dentistas-conteudo img{
+  width: 24px;
+}
+
+.carrossel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 0 auto;
+}
+
+.carrossel img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 800px) {
+  .dentistas {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dentistas-conteudo {
+    grid-template-columns: 1fr;
+  }
+  .dentistas ul {
+    font-size: 1rem;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 32px;
+  }
+  .dentistas a {
+    place-self: start;
+  }
+  .carrossel {
+    gap: 10px;
+  }
+  .carrossel img {
+    height: 200px;
+  }
+}

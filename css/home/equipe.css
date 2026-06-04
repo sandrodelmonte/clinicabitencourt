@@ -1,0 +1,65 @@
+.equipe {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #31444B;
+  overflow: hidden;
+}
+
+.equipe img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0px;
+}
+
+.depoimento-equipe {
+  padding: 40px 40px 80px 80px;
+  align-self: end;
+}
+
+.depoimento-equipe p {
+  max-width: 32ch;
+  font-family: 'Merriweather', Times, serif;
+  font-style: italic;
+  font-weight: 300;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.link-equipe {
+  margin-top: 30px;
+}
+
+.depoimento-equipe p::before,
+.depoimento-equipe p::after {
+  font-size: 6rem;
+  color: #26353B;
+  position: absolute;
+}
+
+.depoimento-equipe p::before {
+  content: '“';
+  left: -55px;
+  top: -30px;
+}
+
+.depoimento-equipe p::after {
+  content: '”';
+  right: 5px;
+  bottom: -55px;
+}
+
+@media (max-width: 800px) {
+  .equipe {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .depoimento-equipe p::after {
+  right: -30px;
+  }
+
+  .depoimento-equipe {
+    padding: 40px 20px;
+    justify-self: center;
+  }
+}
